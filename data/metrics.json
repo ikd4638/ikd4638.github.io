@@ -1,10 +1,10 @@
 {
-  "total_publications": 65,
+  "total_publications": 68,
   "first_author_publications": 21,
-  "papers_with_many_authors": 20,
-  "total_citations": 1255,
+  "papers_with_many_authors": 22,
+  "total_citations": 1423,
   "h_index": 19,
-  "i10_index": 31,
-  "average_citations_per_paper": 19.31,
-  "last_updated": "2026-10-01T05:04:45.267285"
+  "i10_index": 39,
+  "average_citations_per_paper": 20.93,
+  "last_updated": "2026-11-01T05:16:23.860114"
 }
